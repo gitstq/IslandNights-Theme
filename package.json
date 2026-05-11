@@ -1,0 +1,64 @@
+{
+  "name": "island-nights-theme",
+  "displayName": "Island Nights Theme",
+  "description": "A beautiful dark theme inspired by ocean islands and tropical nights. Multiple variants included.",
+  "version": "1.0.0",
+  "publisher": "gitstq",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "island",
+    "ocean",
+    "night",
+    "tropical",
+    "color-theme"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1a1f2e",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Island Nights Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/island-nights-dark.json"
+      },
+      {
+        "label": "Island Nights Ocean",
+        "uiTheme": "vs-dark",
+        "path": "./themes/island-nights-ocean.json"
+      },
+      {
+        "label": "Island Nights Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/island-nights-sunset.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitstq/IslandNights-Theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gitstq/IslandNights-Theme/issues"
+  },
+  "homepage": "https://github.com/gitstq/IslandNights-Theme#readme",
+  "license": "MIT",
+  "author": {
+    "name": "gitstq"
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.22.0"
+  }
+}
